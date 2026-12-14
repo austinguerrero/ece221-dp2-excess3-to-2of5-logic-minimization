@@ -13,7 +13,8 @@ Designed the same code converter twice, once for the fewest gates and once for t
 - Built both in OrCAD Capture and verified the correct 2-of-5 code for all ten valid inputs in PSpice.
 
 ## Report
-- 📄 [Full report (PDF)](Guerrero_ECE221_DP2_Logic_Minimization_Code_Converter.pdf)
+- [Full report (PDF)](Guerrero_ECE221_DP2_Logic_Minimization_Code_Converter.pdf)
+- Revised December 2026; corrections are listed in the report’s Revision Notes.
 
 ## Figures
 
